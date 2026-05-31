@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+logs/
+plans/
+scout_*.json
+*.cookies*.json
+.pytest_cache/
